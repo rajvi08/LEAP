@@ -173,10 +173,11 @@ document.addEventListener('DOMContentLoaded', function() {
         title: "Senior Software Engineer",
         company: "TechCorp Inc.",
         description: "We're looking for a passionate software engineer to join our growing team. You'll work on cutting-edge projects using modern technologies and collaborate with talented developers.",
-        rating: "92%",
+        rating: "92",
         skillAlignment: "85%",
         keywordMatch: "78%",
         status: "open",
+        visaSponsorship: "Available",
         skills: ["JavaScript", "React", "Node.js", "Python", "AWS"],
         missingSkills: ["Docker", "Kubernetes"],
         gaps: ["5+ years experience required", "Team leadership experience preferred"],
@@ -187,10 +188,11 @@ document.addEventListener('DOMContentLoaded', function() {
         title: "Product Manager",
         company: "InnovateLab",
         description: "Lead product strategy and development for our flagship platform. Work closely with engineering, design, and business teams to deliver exceptional user experiences.",
-        rating: "88%",
+        rating: "88",
         skillAlignment: "92%",
         keywordMatch: "85%",
         status: "urgent",
+        visaSponsorship: "Not Available",
         skills: ["Product Management", "Agile", "User Research", "Analytics", "Strategy"],
         missingSkills: ["Technical Background"],
         gaps: ["MBA preferred", "3+ years PM experience"],
@@ -220,12 +222,15 @@ document.addEventListener('DOMContentLoaded', function() {
         <div class="job-status ${job.status}">${job.status}</div>
         <div class="job-header">
           <h3 class="job-title">${job.title}</h3>
-          <div class="job-rating">${job.rating}</div>
         </div>
         <div class="job-company">${job.company}</div>
         <div class="job-description">${job.description}</div>
         
         <div class="job-metrics">
+          <div class="metric">
+            <span class="metric-value">${job.rating}</span>
+            <span class="metric-label">Rating</span>
+          </div>
           <div class="metric">
             <span class="metric-value">${job.skillAlignment}</span>
             <span class="metric-label">Skill Match</span>
@@ -237,6 +242,10 @@ document.addEventListener('DOMContentLoaded', function() {
           <div class="metric">
             <span class="metric-value">${job.salary}</span>
             <span class="metric-label">Salary</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value">${job.visaSponsorship}</span>
+            <span class="metric-label">Visa Sponsorship</span>
           </div>
         </div>
 

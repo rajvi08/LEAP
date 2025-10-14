@@ -447,6 +447,13 @@ body {
   display: inline-block;
 }
 
+/* Center Product Manager title specifically */
+.job-card:nth-child(2) .job-title {
+  display: block;
+  text-align: center;
+  margin: 0 auto;
+}
+
 .job-rating {
   background: rgba(255, 255, 255, 0.2);
   color: #333;
@@ -471,7 +478,8 @@ body {
 
 .job-metrics {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
   gap: 1rem;
   margin-bottom: 1.5rem;
 }
