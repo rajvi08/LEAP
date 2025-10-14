@@ -3,7 +3,7 @@ body {
   font-family: 'Arial', sans-serif;
   background: #ffffff;
   overflow-x: hidden;
-  color: #000000;
+  color: #333333;
   position: relative;
 }
 
@@ -127,7 +127,7 @@ body {
   border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: 12px;
   padding: 0.75rem 1.5rem;
-  color: #000000;
+  color: #333333;
   text-decoration: none;
   font-weight: 500;
   font-size: 1.1rem;
@@ -202,6 +202,12 @@ body {
     rgba(255, 255, 255, 0.4) 100%);
   border-radius: 20px;
   z-index: -1;
+}
+
+/* Footer panel: reduce height by trimming padding and margin */
+.footer-panel {
+  padding: 1rem 1.5rem;
+  margin: 1rem auto;
 }
 
 .hero-panel {
@@ -331,7 +337,7 @@ section {
   display: block;
   margin-bottom: 0.5rem;
   font-weight: 600;
-  color: #000;
+  color: #333333;
 }
 
 .form-group input,
@@ -343,7 +349,7 @@ section {
   background: rgba(255, 255, 255, 0.1);
   backdrop-filter: blur(10px);
   font-size: 1rem;
-  color: #000;
+  color: #333333;
   transition: all 0.3s ease;
   box-sizing: border-box;
 }
@@ -390,11 +396,11 @@ section {
 
 .contact-info p {
   margin: 0.5rem 0;
-  color: #000;
+  color: #333333;
 }
 
 .contact-info strong {
-  color: #000;
+  color: #333333;
   font-size: 1.1rem;
 }
 
@@ -408,10 +414,14 @@ section {
 .hero-text h1 {
   font-size: 4rem;
   font-weight: 700;
-  background: linear-gradient(45deg, #2c3e50, #34495e, #2c3e50);
+  background: linear-gradient(45deg, #c7ced5, #e0e5ea, #c7ced5); /* slightly darker tone */
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+  text-shadow:
+    1px 1px 0 rgba(0, 0, 0, 0.25),      /* inner shadow bottom-right */
+    2px 2px 4px rgba(0, 0, 0, 0.15),    /* soft depth */
+    -1px -1px 0 rgba(255, 255, 255, 0.75); /* highlight top-left */
   margin: 0;
   letter-spacing: 2px;
   opacity: 0;
